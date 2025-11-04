@@ -4,7 +4,7 @@ load_dotenv()
 
 
 def main():
-    print("Hello from langchain-course!")
+    print("Hello from langchain-course after removing secret!")
 
 
 if __name__ == "__main__":
